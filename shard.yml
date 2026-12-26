@@ -1,0 +1,10 @@
+name: ara4698
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Maker Memories Guide — Interactive maker memories guide with educational guidance, myths and truths and FAQs (ARA 4698, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4698:
+    main: src/main.cr
