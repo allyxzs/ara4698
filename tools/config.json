@@ -1,0 +1,33 @@
+{
+ "n": 4698,
+ "name": "Maker Memories Guide",
+ "function": "Interactive maker memories guide with educational guidance, myths and truths and FAQs",
+ "palette": "#118ab2",
+ "layout": "dial",
+ "port": 46980,
+ "defaults": [
+  30.0,
+  7.5,
+  1.0,
+  10.0
+ ],
+ "result": [
+  22.5,
+  2.25,
+  17.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (maker memories)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"32\" width=\"72\" height=\"56\" rx=\"8\" fill=\"none\" stroke=\"#118ab2\" stroke-width=\"6\"/><circle cx=\"44\" cy=\"50\" r=\"7\" fill=\"#118ab2\"/><path d=\"M28 84 L52 62 L68 76 L80 66 L92 84\" fill=\"none\" stroke=\"#118ab2\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
